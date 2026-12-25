@@ -56,3 +56,27 @@ self.addEventListener('fetch', (event) => {
     );
   }
 });
+
+/* Deal alerts. The server sends { title, body, data }; data says what to open. */
+self.addEventListener('push', (event) => {
+  const { title, body, data } = event.data.json();
+  event.waitUntil(self.registration.showNotification(title, { body, data, icon: '/app/icons/icon-192.png' }));
+});
+
+self.addEventListener('notificationclick', (event) => {
+  event.notification.close();
+  const data = event.notification.data || {};
+  event.waitUntil(
+    self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((windows) => {
+      const app = windows.find((client) => new URL(client.url).pathname.startsWith(SHELL));
+      if (app) {
+        app.postMessage({ openTarget: data });
+        return app.focus();
+      }
+      const params = new URLSearchParams();
+      if (data.type) params.set('open', data.type);
+      for (const key of ['campaignId', 'responseId', 'conversationId']) if (data[key]) params.set(key, data[key]);
+      return self.clients.openWindow(`${SHELL}?${params}`);
+    }),
+  );
+});
