@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>ShoutOut for Brands</title>
+    <meta name="description" content="Post campaigns, review creators, chat and pay in rupees, from any phone or computer." />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#2952AB" />
+    <link rel="manifest" href="/app/manifest.json" />
+    <link rel="icon" type="image/png" href="/app/icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="/app/icons/apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="ShoutOut" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <style id="expo-reset">
+      html, body { height: 100%; }
+      body { overflow: hidden; background: #fff; }
+      #root { display: flex; height: 100%; flex: 1; }
+      #root:empty::before { content: ''; margin: auto; width: 34px; height: 34px; border-radius: 50%; border: 3px solid #eaf0fb; border-top-color: #2952ab; animation: spin .8s linear infinite; }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      /* Show focus on the whole field, not on the bare input inside it. */
+      input:focus, textarea:focus { outline: none; }
+      :has(> input:focus), :has(> textarea:focus):not(:has(> :nth-child(3))), textarea:focus:not(:nth-child(-n+2)) { outline: 2px solid #2952ab; outline-offset: -1px; border-radius: 8px; }
+    </style>
+  </head>
+  <body>
+    <noscript>Please turn on JavaScript to use ShoutOut.</noscript>
+    <div id="root"></div>
+  <script src="/app/_expo/static/js/web/index-b995c984cb6cf8611d7e125c80c66ca1.js" defer></script>
+</body>
+</html>
