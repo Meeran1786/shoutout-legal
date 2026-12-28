@@ -55,7 +55,7 @@ const organization = {
   parentOrganization: { '@type': 'Organization', name: COMPANY },
   url: url('/'),
   logo: url('/assets/logo-512.png'),
-  email: 'hello@shout-out.me',
+  email: 'support@shout-out.me',
   address: {
     '@type': 'PostalAddress',
     streetAddress: "16-2-664/1, Yonus Plaza, 2nd Floor, Government Printing Press Rd, above Khurana's, Judges Colony, Malakpet",
@@ -66,7 +66,7 @@ const organization = {
   },
   contactPoint: [
     { '@type': 'ContactPoint', contactType: 'customer support', email: 'support@shout-out.me', areaServed: 'IN' },
-    { '@type': 'ContactPoint', contactType: 'sales', email: 'hello@shout-out.me', areaServed: 'IN' }
+    { '@type': 'ContactPoint', contactType: 'sales', email: 'support@shout-out.me', areaServed: 'IN' }
   ]
 };
 const software = {
@@ -309,7 +309,7 @@ const rowNames = {
   contract: 'Contract', tax: 'GST and TDS', language: 'Content-language filter', size: 'Creators', access: 'Where it works'
 };
 const sourceList = (ids) =>
-  `<p class="muted small">Checked on ${readableDate}. Prices and features change, so confirm them with each company. Sources: ${ids.map(source).join('; ')}. "Not published" means we could not confirm it on the pages listed. Product names belong to their owners, and ShoutOut is not affiliated with them. ShoutOut wrote this page, so weigh it accordingly.</p><p class="small">Spotted a mistake? Write to <a href="mailto:hello@shout-out.me">hello@shout-out.me</a> and we will fix it.</p>`;
+  `<p class="muted small">Checked on ${readableDate}. Prices and features change, so confirm them with each company. Sources: ${ids.map(source).join('; ')}. "Not published" means we could not confirm it on the pages listed. Product names belong to their owners, and ShoutOut is not affiliated with them. ShoutOut wrote this page, so weigh it accordingly.</p><p class="small">Spotted a mistake? Write to <a href="mailto:support@shout-out.me">support@shout-out.me</a> and we will fix it.</p>`;
 
 function comparisonPage(slug, c) {
   const path = `/compare/${slug}/`;
@@ -549,7 +549,7 @@ Key facts, checked ${readableDate}:
 - Tax: ${say.taxRow}
 - Languages: brands can filter creators by content language (English, Hindi, Telugu, Tamil, Marathi, Bengali, Kannada, Gujarati, Urdu).
 - Typical price: about ${range(reel.micro.price)} for one Instagram Reel from a creator with 1,000 to 10,000 followers. This is a planning estimate.
-- Contact: hello@shout-out.me, support@shout-out.me
+- Contact: support@shout-out.me
 
 ## Start here
 
