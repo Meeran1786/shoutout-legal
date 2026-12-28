@@ -33,6 +33,10 @@ location ~ "^/r/([A-Za-z0-9]{4,32})\$" { return 302 $API/api/v1/r/\$1; }
 location ^~ /c/ { proxy_pass $API/api/v1/c/; proxy_ssl_server_name on; }
 location = /app/index.html { add_header Cache-Control "no-cache"; }
 location = /app/sw.js { add_header Cache-Control "no-cache"; }
+gzip on;
+gzip_vary on;
+gzip_min_length 1024;
+gzip_types text/css text/plain application/javascript text/javascript application/json application/xml text/xml image/svg+xml application/manifest+json;
 N
 if ! grep -q "snippets/shoutout-app.conf" "$CONF"; then
   cp -p "$CONF" "/root/nginx-shoutout-$STAMP.bak"
