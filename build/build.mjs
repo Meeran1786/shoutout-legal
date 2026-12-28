@@ -114,7 +114,7 @@ function page({ path, title, description, trail, body, schema = [], scripts = []
   const html = `<!doctype html>
 <html lang="en-IN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(fullTitle)}</title><meta name="description" content="${esc(description)}">
-<link rel="icon" type="image/png" href="/assets/logo-64.png"><meta name="theme-color" content="#2952AB"><link rel="apple-touch-icon" href="/assets/logo-180.png">
+<link rel="icon" type="image/png" href="/assets/logo-64.png"><meta name="theme-color" content="#7C3AED"><link rel="apple-touch-icon" href="/assets/logo-180.png">
 <meta property="og:title" content="${esc(fullTitle)}"><meta property="og:description" content="${esc(description)}"><meta property="og:image" content="${url('/assets/og-image.png')}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 ${searchTags({ title: fullTitle, description, path, index, schema: [organization, breadcrumbs(crumbs), ...schema] })}
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
