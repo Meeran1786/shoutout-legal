@@ -22,7 +22,14 @@ grep -q "root $SITE_REPO/" "$CONF"
 
 echo "== 2 new files"
 git -C "$SITE_REPO" log -1 --format='before: %h %s'
-git -C "$SITE_REPO" pull -q --ff-only origin main
+git -C "$SITE_REPO" fetch -q origin main
+# The web app must call the real server. A bundle built without the release
+# settings calls the Android emulator's address, and nobody can sign in.
+if ! git -C "$SITE_REPO" grep -qF "$API/api/v1" FETCH_HEAD -- ':(glob)**/app/_expo/static/js/web/*.js'; then
+  echo "== STOPPED: the new web app does not call $API. Nothing was changed."
+  exit 1
+fi
+git -C "$SITE_REPO" merge -q --ff-only FETCH_HEAD
 git -C "$SITE_REPO" log -1 --format='now:    %h %s'
 
 echo "== 3 addresses"
@@ -33,10 +40,12 @@ location ~ "^/r/([A-Za-z0-9]{4,32})\$" { return 302 $API/api/v1/r/\$1; }
 location ^~ /c/ { proxy_pass $API/api/v1/c/; proxy_ssl_server_name on; }
 location = /app/index.html { add_header Cache-Control "no-cache"; }
 location = /app/sw.js { add_header Cache-Control "no-cache"; }
+location ^~ /app/_expo/static/ { add_header Cache-Control "public, max-age=31536000, immutable"; }
+location ^~ /app/assets/ { default_type font/ttf; add_header Cache-Control "public, max-age=31536000, immutable"; }
 gzip on;
 gzip_vary on;
 gzip_min_length 1024;
-gzip_types text/css text/plain application/javascript text/javascript application/json application/xml text/xml image/svg+xml application/manifest+json;
+gzip_types text/css text/plain application/javascript text/javascript application/json application/xml text/xml image/svg+xml application/manifest+json font/ttf font/otf;
 N
 if ! grep -q "snippets/shoutout-app.conf" "$CONF"; then
   cp -p "$CONF" "/root/nginx-shoutout-$STAMP.bak"
