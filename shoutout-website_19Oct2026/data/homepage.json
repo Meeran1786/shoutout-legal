@@ -1,0 +1,71 @@
+{
+  "_help": "Edit this file to change the homepage cards and the estimator. Set \"sample\" to false in a section only when every entry in it is real and you have permission to show it: that removes the sample label.",
+  "creators": {
+    "sample": true,
+    "items": [
+      { "name": "Ayesha K.", "city": "Hyderabad", "niche": "Food", "platform": "Instagram", "followers": 8400, "engagement": 6.2, "startingRate": 1500 },
+      { "name": "Rohan M.", "city": "Mumbai", "niche": "Fashion", "platform": "Instagram", "followers": 42000, "engagement": 4.1, "startingRate": 6000 },
+      { "name": "Divya S.", "city": "Bengaluru", "niche": "Tech", "platform": "YouTube", "followers": 27500, "engagement": 4.8, "startingRate": 5000 },
+      { "name": "Kabir T.", "city": "Delhi", "niche": "Fitness", "platform": "Instagram", "followers": 9600, "engagement": 5.7, "startingRate": 1800 },
+      { "name": "Sneha P.", "city": "Pune", "niche": "Beauty", "platform": "Instagram", "followers": 15800, "engagement": 5.1, "startingRate": 3000 },
+      { "name": "Farhan A.", "city": "Hyderabad", "niche": "Lifestyle", "platform": "YouTube", "followers": 6100, "engagement": 6.9, "startingRate": 1200 }
+    ]
+  },
+  "caseStudies": {
+    "sample": true,
+    "items": [
+      {
+        "brand": "Chai Corner Cafe",
+        "place": "Hyderabad",
+        "summary": "Neighbourhood café promoting its evening menu with local food creators.",
+        "stats": [
+          { "value": "3", "label": "Reels" },
+          { "value": "48K", "label": "local views" },
+          { "value": "₹12,000", "label": "total spend" }
+        ]
+      },
+      {
+        "brand": "Glow Theory Skincare",
+        "place": "D2C brand",
+        "summary": "Online skincare brand introducing a new product through small beauty creators.",
+        "stats": [
+          { "value": "5", "label": "micro-creators" },
+          { "value": "5.8%", "label": "average engagement" }
+        ]
+      }
+    ]
+  },
+  "estimator": {
+    "_help": "price = rupees per post in a tier 1 city, reach = people reached per post. Both are [low, high]. localShare = part of that reach in the target city.",
+    "platforms": {
+      "INSTAGRAM_REELS": {
+        "label": "Instagram Reel",
+        "micro": { "price": [1000, 5000], "reach": [1500, 8000] },
+        "small": { "price": [5000, 25000], "reach": [8000, 60000] },
+        "mid": { "price": [25000, 90000], "reach": [50000, 250000] }
+      },
+      "INSTAGRAM_STORY": {
+        "label": "Instagram Story",
+        "micro": { "price": [500, 1500], "reach": [200, 1000] },
+        "small": { "price": [1500, 8000], "reach": [1000, 8000] },
+        "mid": { "price": [8000, 30000], "reach": [8000, 40000] }
+      },
+      "YOUTUBE_SHORTS": {
+        "label": "YouTube Short",
+        "micro": { "price": [1000, 4000], "reach": [1000, 8000] },
+        "small": { "price": [4000, 20000], "reach": [7000, 50000] },
+        "mid": { "price": [20000, 75000], "reach": [40000, 200000] }
+      }
+    },
+    "tiers": {
+      "micro": "Micro (1K to 10K followers)",
+      "small": "Small (10K to 100K followers)",
+      "mid": "Mid-tier (100K to 500K followers)"
+    },
+    "cities": {
+      "tier1": { "label": "Tier 1 (like Hyderabad, Mumbai)", "priceFactor": 1, "localShare": 0.5 },
+      "tier2": { "label": "Tier 2 (like Jaipur, Kochi)", "priceFactor": 0.8, "localShare": 0.4 },
+      "tier3": { "label": "Tier 3 and smaller towns", "priceFactor": 0.65, "localShare": 0.3 }
+    }
+  }
+}

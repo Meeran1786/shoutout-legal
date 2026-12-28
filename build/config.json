@@ -1,0 +1,16 @@
+{
+  "_help": "Settings for the generated pages. After a change, run: node build/build.mjs",
+  "siteUrl": "https://shout-out.me",
+  "siteDir": "shoutout-website_19Oct2026",
+  "apiUrl": "https://api.shout-out.me/api/v1",
+  "updated": "2026-12-25",
+
+  "_escrowLive": "true only when ESCROW_ENABLED is true on the server and the lawyer or Razorpay has agreed to the word escrow.",
+  "escrowLive": false,
+  "_tdsLive": "true only when TDS_ENABLED is true on the server and the accountant has agreed.",
+  "tdsLive": false,
+
+  "_indexDirectory": "Which city and niche pages search engines may list. \"when-real\": only pages with at least minRealCreators opted-in creators. \"all\": every page.",
+  "indexDirectory": "when-real",
+  "minRealCreators": 3
+}

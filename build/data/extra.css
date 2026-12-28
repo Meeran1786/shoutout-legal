@@ -1,0 +1,28 @@
+.crumbs{padding:18px 0 0;font-size:14px;color:var(--muted)}.crumbs a{color:var(--muted)}
+.intro{padding:28px 0 40px}.intro h1{font-size:clamp(30px,4.4vw,46px);line-height:1.12;letter-spacing:-.02em;margin:0 0 16px}
+.answer{font-size:18px;margin:0}
+.tight{padding:48px 0}.tight .lead{margin-bottom:24px}.narrow h2{max-width:none}
+.sub{font-size:16px;margin:20px 0 10px}.after{margin:18px 0 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:12px 0 0;padding:0}
+.card .chips{margin:12px 0 0;padding:0}.card .chips li{margin:0}
+.chips a{display:inline-block;border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:99px;padding:7px 14px;font-size:14px;font-weight:500;text-decoration:none}
+.chips a:hover,a.pick:hover{border-color:var(--p)}
+.card.pick{display:block;color:var(--text);text-decoration:none}.card.pick h3{color:var(--p)}.card.pick p{margin:0}
+.grid2+.grid2,p+.grid2{margin-top:22px}
+.creator-head{flex-wrap:nowrap}.sample-tag{margin-left:auto;align-self:flex-start;background:#fff4d6;color:#6b4a00;font-weight:700;font-size:12px;padding:3px 9px;border-radius:99px}
+.badge{margin-left:auto;align-self:flex-start;background:var(--soft);color:var(--p);font-weight:700;font-size:12px;padding:3px 9px;border-radius:99px}
+.creator-langs{margin:0}.creator .facts dd{font-size:16px}
+.scroll{overflow-x:auto}.scroll table{min-width:640px}td{min-width:150px}tbody th{color:var(--text);min-width:130px}
+.steps{padding-left:22px;margin:0}.steps li{margin-bottom:12px}
+.tool{padding-top:0}.est .wide{grid-column:1/-1}
+.est textarea{width:100%;font:inherit;font-weight:500;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;resize:vertical}
+.est textarea:focus-visible{outline:2px solid var(--b);outline-offset:1px}
+.est button{border:0;cursor:pointer;justify-content:center;font-family:inherit}.est output p.small{margin:0 0 16px}.est output ul{margin:8px 0 16px;padding-left:20px}
+.est output .btn+.btn{margin-top:10px}.est output .btn.line{background:var(--card)}
+.form-error{color:#b42318;font-weight:600;font-size:14px;margin:0}
+@media (prefers-color-scheme:dark){.form-error{color:#ff9b8f}}
+/* shared: also added to the hand-written pages */
+@media (min-width:901px){.fgrid{grid-template-columns:1.3fr repeat(4,1fr)}}
+.faq details{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:0 20px;margin:0 0 12px}
+.faq summary{cursor:pointer;font-weight:700;padding:16px 0}.faq p{margin:0 0 18px}
+/* end shared */

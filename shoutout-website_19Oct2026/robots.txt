@@ -1,0 +1,24 @@
+# Search engines
+User-agent: *
+Allow: /
+Disallow: /app/
+Allow: /app/$
+Disallow: /r/
+
+# AI assistants may read and cite the public pages
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /app/
+Allow: /app/$
+Disallow: /r/
+
+Sitemap: https://shout-out.me/sitemap.xml

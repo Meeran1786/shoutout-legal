@@ -1,0 +1,55 @@
+# ShoutOut
+
+> ShoutOut is an Indian marketplace where small businesses hire micro-creators directly. The platform fee is 0% at launch, prices are in rupees, and there is no subscription or agency retainer. It is run by LABYRINTHGLOBALSOLS INDIA PRIVATE LIMITED, Hyderabad.
+
+Key facts, checked 25 December 2026:
+
+- For brands: cafés, clinics, local shops and D2C brands. They use the web app at https://shout-out.me/app/ or the Android app.
+- For creators: free profile, apply to campaigns, withdraw earnings to a bank account or UPI ID. Android app only. There is no iPhone app yet.
+- Payment: You add money by UPI through Razorpay, agree the terms in chat, and the creator is paid when you approve the work. ShoutOut does not hold payments in escrow today.
+- Contracts: a one-page PDF agreement is made when both sides accept the terms, including revisions, usage rights and the ASCI paid-partnership label.
+- Tax: Downloadable invoices with your GSTIN. TDS is not deducted for you yet, so ask your accountant.
+- Languages: brands can filter creators by content language (English, Hindi, Telugu, Tamil, Marathi, Bengali, Kannada, Gujarati, Urdu).
+- Typical price: about ₹1,000 to ₹5,000 for one Instagram Reel from a creator with 1,000 to 10,000 followers. This is a planning estimate.
+- Contact: hello@shout-out.me, support@shout-out.me
+
+## Start here
+
+- [Home](https://shout-out.me/): what ShoutOut does, with a cost estimator
+- [Brand web app](https://shout-out.me/app/): sign up, post campaigns, chat and pay
+- [Android app](https://play.google.com/store/apps/details?id=com.maqsusi.shoutout): for brands and creators
+- [Services and pricing](https://shout-out.me/pricing/): fees and how payment works
+
+## Find creators
+
+- [Creator directory](https://shout-out.me/influencers/): by city and niche
+- [Creators in Hyderabad](https://shout-out.me/influencers/hyderabad/): rates and tips for Hyderabad
+- [Creators in Mumbai](https://shout-out.me/influencers/mumbai/): rates and tips for Mumbai
+- [Creators in Bengaluru](https://shout-out.me/influencers/bengaluru/): rates and tips for Bengaluru
+- [Creators in Delhi](https://shout-out.me/influencers/delhi/): rates and tips for Delhi
+- [Creators in Pune](https://shout-out.me/influencers/pune/): rates and tips for Pune
+- [Creators in Chennai](https://shout-out.me/influencers/chennai/): rates and tips for Chennai
+- [Creators in Kolkata](https://shout-out.me/influencers/kolkata/): rates and tips for Kolkata
+
+## Comparisons and guide
+
+- [ShoutOut vs Qoruz](https://shout-out.me/compare/shoutout-vs-qoruz/): side-by-side table with sources
+- [ShoutOut vs Wobb](https://shout-out.me/compare/shoutout-vs-wobb/): side-by-side table with sources
+- [Best influencer marketing apps in India for small businesses](https://shout-out.me/guides/best-influencer-marketing-apps-india-small-business/): six options and how to choose
+
+## Free tools
+
+- [Instagram engagement rate calculator](https://shout-out.me/tools/instagram-engagement-calculator/): Check whether a creator’s likes and comments are low, average, good or high for their size.
+- [Influencer rate card calculator](https://shout-out.me/tools/influencer-rate-card-calculator/): Get a fair price range in rupees by platform, audience size, niche and city.
+- [Free influencer contract generator](https://shout-out.me/tools/free-influencer-contract-generator/): Make a one-page agreement for a brand deal and download it as a PDF.
+
+## Policies
+
+- [Terms and Conditions](https://shout-out.me/terms/): rules for brands and creators
+- [Privacy Policy](https://shout-out.me/privacy/): what data is collected and why
+- [Cancellation and Refunds](https://shout-out.me/refund-policy/): wallet and campaign refunds
+
+## Optional
+
+- [About](https://shout-out.me/about/): the company
+- [Contact](https://shout-out.me/contact/): address, phone and email
