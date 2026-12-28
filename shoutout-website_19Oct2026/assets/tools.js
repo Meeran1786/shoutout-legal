@@ -95,16 +95,16 @@
     var left = 48, width = 499, y = 48;
     var line = size * 1.4;
     function text(value, x, w, style, color) {
-      doc.setFont('Noto', style).setFontSize(size).setTextColor(color || '#1c1a24');
+      doc.setFont('Noto', style).setFontSize(size).setTextColor(color || '#0F172A');
       var lines = doc.splitTextToSize(value, w);
       doc.text(lines, x, y, { baseline: 'top', lineHeightFactor: 1.4 });
       return lines.length * line;
     }
-    doc.setFont('Noto', 'bold').setFontSize(18).setTextColor('#1c1a24');
+    doc.setFont('Noto', 'bold').setFontSize(18).setTextColor('#0F172A');
     doc.text('Influencer Collaboration Agreement', left, y, { baseline: 'top' });
     y += 28;
-    y += text('Date: ' + terms.date, left, width, 'normal', '#625e70') + 8;
-    doc.setDrawColor('#e5e7eb').line(left, y, left + width, y);
+    y += text('Date: ' + terms.date, left, width, 'normal', '#475569') + 8;
+    doc.setDrawColor('#E9E5FF').line(left, y, left + width, y);
     y += 10;
 
     [
@@ -127,22 +127,22 @@
       ['Cancellation', 'Either side may cancel in writing before work starts, at no cost. After that, the brand pays for the work already done.'],
       ['Disputes', 'Both sides first try to settle a problem in writing. Indian law applies to this agreement.']
     ].forEach(function (clause) {
-      y += text(clause[0], left, width, 'bold', '#2952AB');
+      y += text(clause[0], left, width, 'bold', '#7C3AED');
       y += text(clause[1], left, width, 'normal') + 6;
     });
 
     y += 30;
     [[terms.brand, 'For the brand', left], [terms.creator, 'Creator', left + 262]].forEach(function (side) {
-      doc.setDrawColor('#1c1a24').line(side[2], y, side[2] + 237, y);
+      doc.setDrawColor('#0F172A').line(side[2], y, side[2] + 237, y);
       var top = y;
       y += 8;
       y += text(side[0], side[2], 237, 'bold');
-      y += text(side[1] + '. Signature and date', side[2], 237, 'normal', '#625e70');
+      y += text(side[1] + '. Signature and date', side[2], 237, 'normal', '#475569');
       y = top;
     });
     y += 8 + line * 4;
 
-    doc.setFont('Noto', 'normal').setFontSize(8).setTextColor('#625e70');
+    doc.setFont('Noto', 'normal').setFontSize(8).setTextColor('#475569');
     doc.text('Made with the free contract generator at shout-out.me. A general template, not legal advice.', left, 812);
     return y;
   }
